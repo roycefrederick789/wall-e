@@ -5,7 +5,7 @@ This project develops a robot head that can track the person's head when the per
 <img width="1000" alt="moretea_head2 drawio" src="https://github.com/user-attachments/assets/02b7ceed-20e5-4508-9a32-e088f1567f5d" />
 
 
-## Setting Up the robot
+## Setting Up the Robot
 **Step 1:** Connect the ESP32 to WSL via USB
 
 Refer to the Microsoft documentation for more details https://learn.microsoft.com/en-us/windows/wsl/connect-usb)
@@ -94,6 +94,7 @@ Refer to the Microsoft documentation for more details https://learn.microsoft.co
    source .venv/bin/activate
    pip install opencv-python
    pip install mediapipe
+   pip install "numpy<2.0"
    ```
 4. Build the package and source the workspace environment:
     ```
